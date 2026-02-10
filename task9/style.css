@@ -1,0 +1,95 @@
+body {
+    
+    background-color: lightgrey;
+    display: flex; /* Centers the card on the screen */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.card {
+
+    border-width: 2px;
+    border-style: solid;
+    background-color: white;
+    border-color: black;
+
+}
+
+#body2 {
+    
+    background-color: lightgrey;
+
+}
+
+.card4 {
+    
+    border-width: 4px;
+    border-style: solid;
+    background-color: whitesmoke;
+    border-color: black;
+    border-radius: 10px;
+    height: 320px;
+    width: 290px;
+
+}
+
+.card3 {
+
+    border-width: 4px;
+    border-style: solid;
+    background-color: whitesmoke;
+    border-color: black;
+    border-radius: 10px;
+    
+}
+
+.card2 {
+
+    border-width: 4px;
+    border-style: solid;
+    background-color: whitesmoke;
+    border-color: black;
+    border-radius: 10px;
+    
+}
+
+
+#p2:hover {
+    
+    background-color: red;
+
+}
+
+#n2:hover {
+
+    background-color: green;
+    
+}
+
+#resett {
+    
+    border-width: 2px;
+    border-radius: 3px;
+
+}
+
+#submitt {
+
+    border-width: 2px;
+    border-radius: 3px;
+
+}
+
+#success {
+
+    color: green;
+    
+}
+
+#page4 {
+
+    margin-top: 15px;
+
+}
